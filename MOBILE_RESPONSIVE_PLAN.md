@@ -2,9 +2,9 @@
 
 
 ## Status
-- [ ] Phase 0 — Fix App.tsx
-- [ ] Phase 1 — Mobile Navbar
-- [ ] Phase 2 — Mobile Hero
+- [x] Phase 0 — Fix App.tsx
+- [x] Phase 1 — Mobile Navbar
+- [x] Phase 2 — Mobile Hero
 - [ ] Phase 3 — Mobile Industries
 - [ ] Phase 4 — Mobile Testimonials
 - [ ] Phase 5 — Mobile CTA
